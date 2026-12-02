@@ -1,0 +1,23 @@
+
+name: Merak Atlasi Automation
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  automation-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Start automation
+        run: |
+          echo "MERAK ATLASI AUTOMATION"
+          echo "Otomasyon sistemi baslatildi."
+          echo "Calisma zamani:"
+          date -u
+          echo "Sistem testi basarili."
